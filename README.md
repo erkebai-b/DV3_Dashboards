@@ -2,6 +2,8 @@
 
 Three evidence dashboards, each answering one question for a specific reader, with every number traced to who measured it.
 
+**Live site:** [dv-3-dashboards.vercel.app](https://dv-3-dashboards.vercel.app)
+
 | Dashboard | Question | Main sources |
 |---|---|---|
 | Oil market (`/oil`) | Where is oil demand still growing, who supplies it, and how have prices responded (including daily prices for 2024–2026)? | EIA spot prices; Energy Institute Statistical Review (via Our World in Data) |
@@ -75,6 +77,10 @@ Every headline finding carries a one-to-five-star evidence rating and each dashb
 
 ## Known limits
 
-- The FiveThirtyEight poll archive ends with 2022, and no 2026 polls or results are included.
+- The FiveThirtyEight poll archive ends with 2022. 2026 polls come only from the hand-maintained curated workbook, and the 3 November 2026 results are not included.
 - After the new Congress is sworn in on 3 January 2027, the 2026 seat list will no longer match the roster. The elections refresh will then fail validation by design: that dashboard keeps its last valid snapshot while the others continue to refresh.
 - Oryx stopped listing reconnaissance UAVs after 3 May 2026, so the claimed-versus-verified comparison ends in April 2026.
+
+## Use of AI
+
+This project was built with Claude (Anthropic). Claude generated the code, data pipelines, data contracts and on-page text. The author, Erkebai Bakhavadinov, chose the subjects, directed the design and revisions, reviewed and ran the code locally, and deployed the site through GitHub and Vercel. Factual claims and source licences were checked against the original sources; see the Method page for the evidence ratings.
