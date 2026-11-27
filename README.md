@@ -78,7 +78,7 @@ Every headline finding carries a one-to-five-star evidence rating and each dashb
 ## Known limits
 
 - The FiveThirtyEight poll archive ends with 2022. 2026 polls come only from the hand-maintained curated workbook, and the 3 November 2026 results are not included.
-- After the new Congress is sworn in on 3 January 2027, the 2026 seat list will no longer match the roster. The elections refresh will then fail validation by design: that dashboard keeps its last valid snapshot while the others continue to refresh.
+- The 2026 seat list comes from the legislator roster as it stood before election day (pinned to commit `15530b7`, 24 October 2026), so it keeps showing the 35 contests and their pre-election incumbents now that winners are being added to the roster.
 - Oryx stopped listing reconnaissance UAVs after 3 May 2026, so the claimed-versus-verified comparison ends in April 2026.
 
 ## Use of AI

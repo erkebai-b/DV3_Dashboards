@@ -40,14 +40,20 @@ DATA = ROOT / "data"
 RAW = DATA / "raw"
 MANIFEST = ROOT / "dashboard.yml"
 
+ROSTER_COMMIT = "15530b7d621009eb5fc7eda67f75194d7d91f8c1"
+
 RAW_SOURCES = {
     "raw_polls.csv": "https://raw.githubusercontent.com/fivethirtyeight/data/master/pollster-ratings/raw_polls.csv",
     "election_results_senate.csv":
         "https://raw.githubusercontent.com/fivethirtyeight/election-results/main/election_results_senate.csv",
     "election_results_presidential.csv":
         "https://raw.githubusercontent.com/fivethirtyeight/election-results/main/election_results_presidential.csv",
+    # Pinned to the last roster commit before the 3 November 2026 election (24 October 2026). The 2026 ballot
+    # is fixed history now: from 14 November the roster records the special-election winners, which would drop
+    # the Ohio and Florida contests and replace the pre-election incumbents shown on the dashboard.
     "legislators-current.yaml":
-        "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+        "https://raw.githubusercontent.com/unitedstates/congress-legislators/"
+        f"{ROSTER_COMMIT}/legislators-current.yaml",
 }
 
 RACE_TYPES = {"Sen-G": "Senate", "Gov-G": "Governor", "House-G": "House", "Pres-G": "President"}
