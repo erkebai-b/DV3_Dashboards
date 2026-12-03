@@ -3,8 +3,8 @@
     "oil": {
       "prices": {
         "file": "/data/oil/prices.csv",
-        "rows": 884,
-        "latest_observation": "2026-10-01"
+        "rows": 886,
+        "latest_observation": "2026-11-01"
       },
       "regions": {
         "file": "/data/oil/regions.csv",
@@ -23,8 +23,8 @@
       },
       "prices_daily": {
         "file": "/data/oil/prices_daily.csv",
-        "rows": 1459,
-        "latest_observation": "2026-11-24"
+        "rows": 1468,
+        "latest_observation": "2026-12-01"
       }
     },
     "elections": {
@@ -72,5 +72,5 @@
       }
     }
   },
-  "refreshed_at": "2026-12-02T15:40:32Z"
+  "refreshed_at": "2026-12-03T20:13:02Z"
 }
