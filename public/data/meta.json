@@ -23,8 +23,8 @@
       },
       "prices_daily": {
         "file": "/data/oil/prices_daily.csv",
-        "rows": 1498,
-        "latest_observation": "2026-12-22"
+        "rows": 1505,
+        "latest_observation": "2026-12-29"
       }
     },
     "elections": {
@@ -72,5 +72,5 @@
       }
     }
   },
-  "refreshed_at": "2026-12-31T00:30:15Z"
+  "refreshed_at": "2027-01-01T00:47:05Z"
 }
